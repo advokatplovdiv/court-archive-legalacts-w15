@@ -8,12 +8,7 @@
   "adms_kyustendil",
   "adms_smolyan"
  ],
- "gapq": [
-  [
-   2,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 457,
  "blocked_runs": 0,
@@ -79,6 +74,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "adms_vidin": {
+   "2020": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
