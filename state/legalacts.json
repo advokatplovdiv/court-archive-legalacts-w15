@@ -5,15 +5,19 @@
  "n": 1,
  "misses": 0,
  "done_tasks": [],
- "gapq": [
-  [
-   0,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 22,
  "blocked_runs": 0,
  "disc": 0,
- "pause_until": 0
+ "pause_until": 0,
+ "gapstats": {
+  "adms_kyustendil": {
+   "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  }
+ }
 }
