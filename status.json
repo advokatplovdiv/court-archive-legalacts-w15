@@ -1,13 +1,13 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-16 18:09 UTC",
+ "updated": "2026-12-16 18:22 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
    "label": "АдмС Кюстендил",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1671,
    "other": 1211
@@ -17,8 +17,8 @@
    "label": "АдмС Смолян",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
+   "state": "върви",
+   "at": "2019 вид 07 № 1",
    "decisions": 0,
    "other": 0
   },
