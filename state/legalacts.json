@@ -7,12 +7,7 @@
  "done_tasks": [
   "adms_kyustendil"
  ],
- "gapq": [
-  [
-   1,
-   2016
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 871,
  "blocked_runs": 0,
@@ -68,6 +63,11 @@
     "acts": 0
    },
    "2017": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2016": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
