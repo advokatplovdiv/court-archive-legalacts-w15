@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-16 08:44 UTC",
+ "updated": "2026-12-16 08:48 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -8,9 +8,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2019 вид 07 № 456",
-   "decisions": 466,
-   "other": 373
+   "at": "2019 вид 07 № 484",
+   "decisions": 482,
+   "other": 383
   },
   {
    "court": "adms_smolyan",
