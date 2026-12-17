@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-17 09:37 UTC",
+ "updated": "2026-12-17 10:07 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -27,7 +27,7 @@
    "label": "АдмС Видин",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1306,
    "other": 994
@@ -37,10 +37,10 @@
    "label": "АдмС Търговище",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 07 № 259",
+   "decisions": 110,
+   "other": 116
   },
   {
    "court": "rs_elena",
