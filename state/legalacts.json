@@ -9,12 +9,7 @@
   "adms_smolyan",
   "adms_vidin"
  ],
- "gapq": [
-  [
-   3,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 223,
  "blocked_runs": 0,
@@ -119,6 +114,11 @@
   },
   "adms_targovishte": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
