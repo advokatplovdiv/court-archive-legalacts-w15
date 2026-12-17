@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-17 16:41 UTC",
+ "updated": "2026-12-17 17:11 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -37,7 +37,7 @@
    "label": "АдмС Търговище",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 926,
    "other": 535
@@ -47,10 +47,10 @@
    "label": "РС Елена",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 02 № 8",
+   "decisions": 20,
+   "other": 11
   },
   {
    "court": "rs_topolovgrad",
