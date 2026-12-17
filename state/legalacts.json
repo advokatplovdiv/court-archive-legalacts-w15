@@ -9,12 +9,7 @@
   "adms_smolyan",
   "adms_vidin"
  ],
- "gapq": [
-  [
-   3,
-   2016
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 6,
  "blocked_runs": 0,
@@ -134,6 +129,11 @@
     "acts": 0
    },
    "2017": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2016": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
