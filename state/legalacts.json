@@ -10,12 +10,7 @@
   "adms_vidin",
   "adms_targovishte"
  ],
- "gapq": [
-  [
-   4,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 92,
  "blocked_runs": 1,
@@ -152,6 +147,11 @@
   },
   "rs_elena": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
