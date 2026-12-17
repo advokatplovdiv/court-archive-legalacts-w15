@@ -1,16 +1,21 @@
 {
  "task": 2,
- "year_i": 2,
- "kind_i": 1,
+ "year_i": 3,
+ "kind_i": 0,
  "n": 1,
  "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
   "adms_smolyan"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   2,
+   2018
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 635,
+ "cycle_reqs": 1241,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
