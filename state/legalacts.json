@@ -1,9 +1,9 @@
 {
  "task": 6,
  "year_i": 2,
- "kind_i": 0,
- "n": 211,
- "misses": 8,
+ "kind_i": 1,
+ "n": 15,
+ "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
   "adms_smolyan",
@@ -14,7 +14,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 382,
+ "cycle_reqs": 1210,
  "blocked_runs": 0,
  "disc": 1,
  "pause_until": 0,
