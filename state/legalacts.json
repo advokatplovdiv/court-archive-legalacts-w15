@@ -1,9 +1,9 @@
 {
  "task": 5,
- "year_i": 2,
- "kind_i": 1,
- "n": 266,
- "misses": 97,
+ "year_i": 3,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
   "adms_smolyan",
@@ -11,12 +11,17 @@
   "adms_targovishte",
   "rs_elena"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   5,
+   2018
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 106,
  "blocked_runs": 0,
- "disc": 1,
- "pause_until": 1797583034.582686,
+ "disc": 0,
+ "pause_until": 0,
  "gapstats": {
   "adms_kyustendil": {
    "2020": {
