@@ -12,12 +12,7 @@
   "rs_elena",
   "rs_topolovgrad"
  ],
- "gapq": [
-  [
-   6,
-   2015
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 186,
  "blocked_runs": 0,
@@ -238,6 +233,11 @@
     "acts": 0
    },
    "2016": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2015": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
