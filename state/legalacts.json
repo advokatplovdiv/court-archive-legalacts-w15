@@ -2,8 +2,8 @@
  "task": 6,
  "year_i": 4,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 271,
+ "misses": 12,
  "done_tasks": [
   "adms_kyustendil",
   "adms_smolyan",
@@ -14,9 +14,9 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 688,
+ "cycle_reqs": 1261,
  "blocked_runs": 0,
- "disc": 0,
+ "disc": 1,
  "pause_until": 0,
  "gapstats": {
   "adms_kyustendil": {
