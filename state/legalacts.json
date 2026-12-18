@@ -12,12 +12,7 @@
   "rs_elena",
   "rs_topolovgrad"
  ],
- "gapq": [
-  [
-   6,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1339,
  "blocked_runs": 0,
@@ -218,6 +213,11 @@
   },
   "rs_tryavna": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
