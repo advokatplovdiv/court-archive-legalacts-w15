@@ -1,8 +1,8 @@
 {
  "task": 6,
- "year_i": 0,
- "kind_i": 1,
- "n": 37,
+ "year_i": 1,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
@@ -12,11 +12,16 @@
   "rs_elena",
   "rs_topolovgrad"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   6,
+   2020
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 1001,
+ "cycle_reqs": 1251,
  "blocked_runs": 0,
- "disc": 1,
+ "disc": 0,
  "pause_until": 0,
  "gapstats": {
   "adms_kyustendil": {
