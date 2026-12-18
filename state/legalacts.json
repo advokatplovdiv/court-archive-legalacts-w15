@@ -1,6 +1,6 @@
 {
- "task": 4,
- "year_i": 6,
+ "task": 5,
+ "year_i": 1,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -8,11 +8,17 @@
   "adms_kyustendil",
   "adms_smolyan",
   "adms_vidin",
-  "adms_targovishte"
+  "adms_targovishte",
+  "rs_elena"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   5,
+   2020
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 266,
+ "cycle_reqs": 928,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
