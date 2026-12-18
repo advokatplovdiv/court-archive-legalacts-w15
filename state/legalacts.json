@@ -1,21 +1,22 @@
 {
- "task": 5,
- "year_i": 6,
- "kind_i": 0,
- "n": 1,
+ "task": 6,
+ "year_i": 0,
+ "kind_i": 1,
+ "n": 37,
  "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
   "adms_smolyan",
   "adms_vidin",
   "adms_targovishte",
-  "rs_elena"
+  "rs_elena",
+  "rs_topolovgrad"
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 481,
+ "cycle_reqs": 1001,
  "blocked_runs": 0,
- "disc": 0,
+ "disc": 1,
  "pause_until": 0,
  "gapstats": {
   "adms_kyustendil": {

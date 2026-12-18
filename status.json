@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-18 13:32 UTC",
+ "updated": "2026-12-18 14:02 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -57,7 +57,7 @@
    "label": "РС Тополовград",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 477,
    "other": 0
@@ -67,9 +67,9 @@
    "label": "РС Трявна",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 02 № 37",
+   "decisions": 51,
    "other": 0
   },
   {
