@@ -1,7 +1,7 @@
 {
  "task": 7,
- "year_i": 5,
- "kind_i": 1,
+ "year_i": 6,
+ "kind_i": 0,
  "n": 1,
  "misses": 0,
  "done_tasks": [
@@ -13,9 +13,14 @@
   "rs_topolovgrad",
   "rs_tryavna"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   7,
+   2015
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 589,
+ "cycle_reqs": 1258,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
