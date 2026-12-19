@@ -13,12 +13,7 @@
   "rs_topolovgrad",
   "rs_tryavna"
  ],
- "gapq": [
-  [
-   7,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 868,
  "blocked_runs": 0,
@@ -251,6 +246,11 @@
   },
   "rs_chepelare": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
