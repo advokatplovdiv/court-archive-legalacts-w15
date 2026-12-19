@@ -15,7 +15,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 0,
+ "cycle_reqs": 224,
  "blocked_runs": 1,
  "disc": 0,
  "pause_until": 0,
@@ -291,5 +291,5 @@
    "02"
   ]
  ],
- "vi": 1
+ "vi": 3
 }
