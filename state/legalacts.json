@@ -16,7 +16,7 @@
  "gapq": [],
  "gapv": 1,
  "cycle_reqs": 0,
- "blocked_runs": 0,
+ "blocked_runs": 1,
  "disc": 0,
  "pause_until": 0,
  "gapstats": {
