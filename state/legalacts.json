@@ -1,9 +1,9 @@
 {
  "task": 7,
- "year_i": 3,
- "kind_i": 1,
- "n": 65,
- "misses": 2,
+ "year_i": 4,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
   "adms_smolyan",
@@ -13,11 +13,16 @@
   "rs_topolovgrad",
   "rs_tryavna"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   7,
+   2017
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 400,
+ "cycle_reqs": 1021,
  "blocked_runs": 0,
- "disc": 1,
+ "disc": 0,
  "pause_until": 0,
  "gapstats": {
   "adms_kyustendil": {
