@@ -1,6 +1,6 @@
 {
  "task": 7,
- "year_i": 1,
+ "year_i": 2,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -13,9 +13,14 @@
   "rs_topolovgrad",
   "rs_tryavna"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   7,
+   2019
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 644,
+ "cycle_reqs": 868,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
