@@ -1,9 +1,9 @@
 {
  "task": 8,
- "year_i": 1,
+ "year_i": 2,
  "kind_i": 0,
- "n": 309,
- "misses": 81,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
   "adms_smolyan",
@@ -14,12 +14,17 @@
   "rs_tryavna",
   "rs_chepelare"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   8,
+   2019
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 531,
  "blocked_runs": 0,
- "disc": 1,
- "pause_until": 1797668653.8668141,
+ "disc": 0,
+ "pause_until": 0,
  "gapstats": {
   "adms_kyustendil": {
    "2020": {
