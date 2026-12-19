@@ -13,12 +13,17 @@
   "rs_topolovgrad",
   "rs_tryavna"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   7,
+   2020
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 1258,
+ "cycle_reqs": 1400,
  "blocked_runs": 0,
  "disc": 0,
- "pause_until": 0,
+ "pause_until": 1797662786.9612985,
  "gapstats": {
   "adms_kyustendil": {
    "2020": {
@@ -276,5 +281,20 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2020,
+   "02"
+  ],
+  [
+   2019,
+   "01"
+  ],
+  [
+   2019,
+   "02"
+  ]
+ ],
+ "vi": 1
 }
