@@ -1,6 +1,6 @@
 {
- "task": 7,
- "year_i": 6,
+ "task": 8,
+ "year_i": 1,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -11,12 +11,18 @@
   "adms_targovishte",
   "rs_elena",
   "rs_topolovgrad",
-  "rs_tryavna"
+  "rs_tryavna",
+  "rs_chepelare"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   8,
+   2020
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 224,
- "blocked_runs": 1,
+ "cycle_reqs": 771,
+ "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
  "gapstats": {
@@ -276,20 +282,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2020,
-   "02"
-  ],
-  [
-   2019,
-   "01"
-  ],
-  [
-   2019,
-   "02"
-  ]
- ],
- "vi": 3
+ }
 }
