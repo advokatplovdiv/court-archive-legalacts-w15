@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-21 12:48 UTC",
+ "updated": "2026-12-21 19:39 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -90,6 +90,86 @@
    "state": "готово",
    "at": "",
    "decisions": 383,
+   "other": 0
+  },
+  {
+   "court": "os_varna",
+   "label": "ОС Варна",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "върви",
+   "at": "2014 вид 05 № 72",
+   "decisions": 46,
+   "other": 20
+  },
+  {
+   "court": "os_kardzhali",
+   "label": "ОС Кърджали",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_pleven",
+   "label": "ОС Плевен",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_lovech",
+   "label": "ОС Ловеч",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_burgas",
+   "label": "АдмС Бургас",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_pernik",
+   "label": "АдмС Перник",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_stara_zagora",
+   "label": "АдмС Стара Загора",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_varna",
+   "label": "АдмС Варна",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
    "other": 0
   }
  ]
