@@ -22,7 +22,7 @@
   ]
  ],
  "gapv": 1,
- "cycle_reqs": 425,
+ "cycle_reqs": 921,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -317,9 +317,9 @@
   },
   "os_varna": {
    "2014": {
-    "probed": 329,
-    "found_cases": 21,
-    "acts": 21
+    "probed": 484,
+    "found_cases": 47,
+    "acts": 48
    }
   }
  },
@@ -2489,5 +2489,5 @@
    2159
   ]
  ],
- "gi": 329
+ "gi": 484
 }
