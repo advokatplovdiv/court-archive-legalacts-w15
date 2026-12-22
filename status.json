@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-22 22:40 UTC",
+ "updated": "2026-12-22 22:43 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -98,9 +98,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2013 вид 09 № 189",
-   "decisions": 5352,
-   "other": 2984
+   "at": "2013 вид 09 № 204",
+   "decisions": 5360,
+   "other": 2989
   },
   {
    "court": "os_kardzhali",
