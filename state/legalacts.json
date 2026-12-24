@@ -22,7 +22,7 @@
   ]
  ],
  "gapv": 1,
- "cycle_reqs": 410,
+ "cycle_reqs": 898,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -327,9 +327,9 @@
     "acts": 82
    },
    "2012": {
-    "probed": 260,
-    "found_cases": 37,
-    "acts": 40
+    "probed": 419,
+    "found_cases": 46,
+    "acts": 49
    }
   }
  },
@@ -2691,5 +2691,5 @@
    3054
   ]
  ],
- "gi": 260
+ "gi": 419
 }
