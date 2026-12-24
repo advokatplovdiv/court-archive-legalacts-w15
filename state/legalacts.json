@@ -17,10 +17,10 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 1400,
- "blocked_runs": 0,
+ "cycle_reqs": 0,
+ "blocked_runs": 1,
  "disc": 1,
- "pause_until": 1798107184.8267734,
+ "pause_until": 0,
  "gapstats": {
   "adms_kyustendil": {
    "2020": {
