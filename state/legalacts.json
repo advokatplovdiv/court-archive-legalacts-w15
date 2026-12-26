@@ -16,14 +16,9 @@
   "rs_ardino",
   "os_varna"
  ],
- "gapq": [
-  [
-   10,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
- "cycle_reqs": 324,
+ "cycle_reqs": 396,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -341,6 +336,13 @@
     "probed": 924,
     "found_cases": 62,
     "acts": 63
+   }
+  },
+  "os_kardzhali": {
+   "2014": {
+    "probed": 24,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
