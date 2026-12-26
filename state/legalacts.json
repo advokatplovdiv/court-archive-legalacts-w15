@@ -22,7 +22,7 @@
   ]
  ],
  "gapv": 1,
- "cycle_reqs": 411,
+ "cycle_reqs": 934,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -337,9 +337,9 @@
     "acts": 120
    },
    "2010": {
-    "probed": 218,
-    "found_cases": 5,
-    "acts": 5
+    "probed": 390,
+    "found_cases": 26,
+    "acts": 27
    }
   }
  },
@@ -4041,5 +4041,5 @@
    2244
   ]
  ],
- "gi": 218
+ "gi": 390
 }
