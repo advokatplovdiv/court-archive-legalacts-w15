@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-26 20:43 UTC",
+ "updated": "2026-12-26 21:11 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -107,7 +107,7 @@
    "label": "ОС Кърджали",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1263,
    "other": 559
@@ -117,10 +117,10 @@
    "label": "ОС Плевен",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 05 № 236",
+   "decisions": 95,
+   "other": 12
   },
   {
    "court": "os_lovech",

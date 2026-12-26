@@ -1,8 +1,8 @@
 {
- "task": 10,
- "year_i": 5,
+ "task": 11,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
+ "n": 236,
  "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
@@ -14,14 +14,15 @@
   "rs_tryavna",
   "rs_chepelare",
   "rs_ardino",
-  "os_varna"
+  "os_varna",
+  "os_kardzhali"
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 844,
+ "cycle_reqs": 1400,
  "blocked_runs": 0,
- "disc": 0,
- "pause_until": 0,
+ "disc": 1,
+ "pause_until": 1798319882.4786038,
  "gapstats": {
   "adms_kyustendil": {
    "2020": {
@@ -365,28 +366,5 @@
     "acts": 2
    }
   }
- },
- "vlist": [
-  [
-   2014,
-   "09"
-  ],
-  [
-   2013,
-   "09"
-  ],
-  [
-   2012,
-   "09"
-  ],
-  [
-   2011,
-   "09"
-  ],
-  [
-   2010,
-   "09"
-  ]
- ],
- "vi": 5
+ }
 }
