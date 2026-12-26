@@ -19,15 +19,11 @@
  "gapq": [
   [
    10,
-   2012
-  ],
-  [
-   10,
    2011
   ]
  ],
  "gapv": 1,
- "cycle_reqs": 231,
+ "cycle_reqs": 468,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -359,7 +355,7 @@
     "acts": 5
    },
    "2012": {
-    "probed": 80,
+    "probed": 159,
     "found_cases": 1,
     "acts": 1
    },
