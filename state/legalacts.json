@@ -16,14 +16,9 @@
   "rs_ardino",
   "os_varna"
  ],
- "gapq": [
-  [
-   10,
-   2011
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
- "cycle_reqs": 634,
+ "cycle_reqs": 744,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -356,6 +351,11 @@
    },
    "2012": {
     "probed": 80,
+    "found_cases": 1,
+    "acts": 1
+   },
+   "2011": {
+    "probed": 37,
     "found_cases": 1,
     "acts": 1
    }
