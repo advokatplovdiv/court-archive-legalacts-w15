@@ -1,8 +1,8 @@
 {
  "task": 11,
- "year_i": 2,
- "kind_i": 2,
- "n": 234,
+ "year_i": 3,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
@@ -17,11 +17,16 @@
   "os_varna",
   "os_kardzhali"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   11,
+   2012
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 459,
+ "cycle_reqs": 1000,
  "blocked_runs": 0,
- "disc": 1,
+ "disc": 0,
  "pause_until": 0,
  "gapstats": {
   "adms_kyustendil": {
