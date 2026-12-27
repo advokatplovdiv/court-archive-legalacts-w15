@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-27 16:59 UTC",
+ "updated": "2026-12-27 17:15 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -118,9 +118,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2011 вид 05 № 255",
-   "decisions": 2030,
-   "other": 373
+   "at": "2011 вид 05 № 413",
+   "decisions": 2090,
+   "other": 375
   },
   {
    "court": "os_lovech",
