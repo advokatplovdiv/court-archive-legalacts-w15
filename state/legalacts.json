@@ -18,14 +18,9 @@
   "os_kardzhali",
   "os_pleven"
  ],
- "gapq": [
-  [
-   12,
-   2011
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
- "cycle_reqs": 341,
+ "cycle_reqs": 669,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -414,6 +409,11 @@
     "probed": 111,
     "found_cases": 16,
     "acts": 17
+   },
+   "2011": {
+    "probed": 110,
+    "found_cases": 2,
+    "acts": 2
    }
   }
  }
