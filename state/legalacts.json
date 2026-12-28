@@ -1,8 +1,8 @@
 {
  "task": 12,
  "year_i": 1,
- "kind_i": 0,
- "n": 456,
+ "kind_i": 1,
+ "n": 85,
  "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
@@ -20,7 +20,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 578,
+ "cycle_reqs": 1252,
  "blocked_runs": 0,
  "disc": 1,
  "pause_until": 0,
