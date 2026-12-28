@@ -17,9 +17,14 @@
   "os_varna",
   "os_kardzhali"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   11,
+   2011
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 913,
+ "cycle_reqs": 1359,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -373,7 +378,7 @@
     "acts": 19
    },
    "2013": {
-    "probed": 89,
+    "probed": 163,
     "found_cases": 15,
     "acts": 15
    },
@@ -393,5 +398,16 @@
     "acts": 4
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2013,
+   "01"
+  ],
+  [
+   2011,
+   "01"
+  ]
+ ],
+ "vi": 2
 }
