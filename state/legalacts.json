@@ -24,10 +24,10 @@
   ]
  ],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 617,
  "blocked_runs": 0,
  "disc": 0,
- "pause_until": 1798428227.6348767,
+ "pause_until": 0,
  "gapstats": {
   "adms_kyustendil": {
    "2020": {
@@ -393,7 +393,7 @@
     "acts": 5
    },
    "2010": {
-    "probed": 280,
+    "probed": 485,
     "found_cases": 1,
     "acts": 1
    }
@@ -2729,5 +2729,5 @@
    244
   ]
  ],
- "gi": 280
+ "gi": 485
 }
