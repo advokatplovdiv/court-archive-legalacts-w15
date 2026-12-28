@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-28 22:35 UTC",
+ "updated": "2026-12-28 22:39 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -127,7 +127,7 @@
    "label": "ОС Ловеч",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1484,
    "other": 1469
@@ -137,10 +137,10 @@
    "label": "АдмС Бургас",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 07 № 25",
+   "decisions": 11,
+   "other": 1
   },
   {
    "court": "adms_pernik",
