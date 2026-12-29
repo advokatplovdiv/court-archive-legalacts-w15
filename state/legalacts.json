@@ -2,7 +2,7 @@
  "task": 13,
  "year_i": 0,
  "kind_i": 0,
- "n": 2121,
+ "n": 2257,
  "misses": 1,
  "done_tasks": [
   "adms_kyustendil",
@@ -21,10 +21,10 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 441,
  "blocked_runs": 0,
  "disc": 1,
- "pause_until": 1798523370.241239,
+ "pause_until": 0,
  "gapstats": {
   "adms_kyustendil": {
    "2020": {
