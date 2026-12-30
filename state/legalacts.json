@@ -19,12 +19,7 @@
   "os_pleven",
   "os_lovech"
  ],
- "gapq": [
-  [
-   13,
-   2013
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 660,
  "blocked_runs": 0,
@@ -429,6 +424,11 @@
   },
   "adms_burgas": {
    "2014": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2013": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
