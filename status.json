@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-30 21:37 UTC",
+ "updated": "2026-12-30 22:13 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -138,9 +138,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2011 вид 07 № 2743",
-   "decisions": 6701,
-   "other": 1697
+   "at": "2011 вид 06 № 96",
+   "decisions": 6709,
+   "other": 1702
   },
   {
    "court": "adms_pernik",
