@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-31 11:28 UTC",
+ "updated": "2026-12-31 11:40 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -148,9 +148,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2013 вид 07 № 644",
-   "decisions": 999,
-   "other": 474
+   "at": "2013 вид 07 № 704",
+   "decisions": 1042,
+   "other": 491
   },
   {
    "court": "adms_stara_zagora",
