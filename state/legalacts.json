@@ -1,6 +1,6 @@
 {
  "task": 13,
- "year_i": 4,
+ "year_i": 5,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -19,9 +19,14 @@
   "os_pleven",
   "os_lovech"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   13,
+   2010
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 517,
+ "cycle_reqs": 1336,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
