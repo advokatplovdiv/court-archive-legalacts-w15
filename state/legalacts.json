@@ -1,8 +1,8 @@
 {
- "task": 14,
- "year_i": 5,
+ "task": 15,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
+ "n": 135,
  "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
@@ -18,13 +18,14 @@
   "os_kardzhali",
   "os_pleven",
   "os_lovech",
-  "adms_burgas"
+  "adms_burgas",
+  "adms_pernik"
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 330,
+ "cycle_reqs": 985,
  "blocked_runs": 0,
- "disc": 0,
+ "disc": 1,
  "pause_until": 0,
  "gapstats": {
   "adms_kyustendil": {
@@ -477,12 +478,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2010,
-   "06"
-  ]
- ],
- "vi": 1
+ }
 }

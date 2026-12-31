@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w15",
- "updated": "2026-12-31 22:39 UTC",
+ "updated": "2026-12-31 23:09 UTC",
  "tasks": [
   {
    "court": "adms_kyustendil",
@@ -147,7 +147,7 @@
    "label": "АдмС Перник",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2082,
    "other": 1026
@@ -157,10 +157,10 @@
    "label": "АдмС Стара Загора",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 07 № 135",
+   "decisions": 62,
+   "other": 71
   },
   {
    "court": "adms_varna",
