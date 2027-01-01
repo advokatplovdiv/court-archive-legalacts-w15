@@ -21,12 +21,7 @@
   "adms_burgas",
   "adms_pernik"
  ],
- "gapq": [
-  [
-   15,
-   2013
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1175,
  "blocked_runs": 0,
@@ -485,6 +480,11 @@
   },
   "adms_stara_zagora": {
    "2014": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2013": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
