@@ -2,7 +2,7 @@
  "task": 15,
  "year_i": 2,
  "kind_i": 0,
- "n": 165,
+ "n": 324,
  "misses": 0,
  "done_tasks": [
   "adms_kyustendil",
@@ -23,7 +23,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 466,
+ "cycle_reqs": 1079,
  "blocked_runs": 0,
  "disc": 1,
  "pause_until": 0,
